@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 162" role="img" aria-labelledby="title desc">
+<title id="title">Named and nameless interpreter stages</title><desc id="desc">A named tree passes through lexical resolution into an offset tree. Runtime evaluation then obtains the value from a captured environment.</desc>
+<rect width="720" height="162" rx="16" fill="#ecf4fa"/>
+<g fill="#fff" stroke="#306589" stroke-width="2"><rect x="20" y="42" width="190" height="82" rx="10"/><rect x="265" y="42" width="190" height="82" rx="10"/><rect x="510" y="42" width="190" height="82" rx="10"/></g>
+<g stroke="#306589" stroke-width="3" fill="none"><path d="M211 83h50m-9-8 9 8-9 8"/><path d="M456 83h50m-9-8 9 8-9 8"/></g>
+<g font-family="system-ui,sans-serif" text-anchor="middle" fill="#102c45"><g font-size="19" font-weight="bold"><text x="115" y="76">Named tree</text><text x="360" y="76">Offset tree</text><text x="605" y="76">Value</text></g><g font-size="14"><text x="115" y="103">x under two binders</text><text x="360" y="103">read slot 1</text><text x="605" y="103">from saved environment</text></g></g></svg>

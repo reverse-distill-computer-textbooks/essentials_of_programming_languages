@@ -1,0 +1,62 @@
+[
+  {
+    "file": "chapters/start.md",
+    "title": "Start here",
+    "part": "Guide"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "01 · Inductive data",
+    "part": "From data to state"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · Data abstraction",
+    "part": "From data to state"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · Expressions and scope",
+    "part": "From data to state"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Stores and state",
+    "part": "From data to state"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · Continuation machines",
+    "part": "Control"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Continuation-passing style",
+    "part": "Control"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · Types and inference",
+    "part": "Static and object structure"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · Modules and abstraction",
+    "part": "Static and object structure"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · Objects and classes",
+    "part": "Static and object structure"
+  },
+  {
+    "file": "chapters/a.md",
+    "title": "A · Further reading",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/b.md",
+    "title": "B · From tokens to trees",
+    "part": "Appendices"
+  }
+]
